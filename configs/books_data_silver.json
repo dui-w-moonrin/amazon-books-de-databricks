@@ -1,0 +1,19 @@
+{
+  "base_table_name": "amazon_books_de.books_data",
+  "schema_detail": {
+    "title": "string",
+    "description": "string",
+    "authors": "string",
+    "image": "string",
+    "preview_link": "string",
+    "publisher": "string",
+    "published_date": "date",
+    "info_link": "string",
+    "categories": "string",
+    "ratings_count": "double"
+  },
+  "keys": [
+    "title"
+  ],
+  "write_mode": "overwrite"
+}

@@ -1,0 +1,3 @@
+{"base_table_name": "amazon_books_de.books_rating",
+"file_path": "/Volumes/workspace/amazon_books_de/raw_volume/books_rating.parquet",
+"write_mode": "overwrite"}

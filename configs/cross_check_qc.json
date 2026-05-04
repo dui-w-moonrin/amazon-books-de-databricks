@@ -1,0 +1,8 @@
+{
+  "books_data_silver_table": "amazon_books_de.books_data_silver",
+  "books_rating_silver_table": "amazon_books_de.books_rating_silver",
+  "qc_books_data_without_rating_table": "amazon_books_de.qc_books_data_without_rating",
+  "qc_books_rating_without_books_data_table": "amazon_books_de.qc_books_rating_without_books_data",
+  "join_key": "book_id",
+  "write_mode": "overwrite"
+}

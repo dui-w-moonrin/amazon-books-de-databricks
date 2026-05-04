@@ -1,0 +1,42 @@
+{
+  "write_mode": "overwrite",
+  "serving_tables": [
+    {
+      "output_name": "books_serving_da",
+      "source_table": "amazon_books_de.books_data_silver",
+      "output_table": "amazon_books_de.gold_books_serving_da",
+      "select_columns": [
+        "book_id",
+        "title",
+        "description",
+        "authors",
+        "publisher",
+        "published_date",
+        "categories",
+        "ratings_count",
+        "load_dt",
+        "load_dttm"
+      ],
+      "filters": [],
+      "deduplicate_on": ["book_id"]
+    },
+    {
+      "output_name": "reviews_serving_da",
+      "source_table": "amazon_books_de.books_rating_silver",
+      "output_table": "amazon_books_de.gold_reviews_serving_da",
+      "select_columns": [
+        "book_id",
+        "title",
+        "price",
+        "review_score",
+        "review_timestamp",
+        "review_date",
+        "review_summary",
+        "load_dt",
+        "load_dttm"
+      ],
+      "filters": [],
+      "deduplicate_on": []
+    }
+  ]
+}

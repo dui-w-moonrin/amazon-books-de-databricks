@@ -1,0 +1,19 @@
+{
+  "base_table_name": "amazon_books_de.books_rating",
+  "schema_detail": {
+    "id": "string",
+    "title": "string",
+    "price": "double",
+    "user_id": "string",
+    "profile_name": "string",
+    "review_helpfulness": "string",
+    "review_score": "double",
+    "review_time": "long",
+    "review_summary": "string",
+    "review_text": "string"
+  },
+  "keys": [],
+  "enable_key_check": false,
+  "enable_duplicate_check": false,
+  "write_mode": "overwrite"
+}

@@ -1,0 +1,34 @@
+{
+  "write_mode": "overwrite",
+  "serving_tables": [
+    {
+      "output_name": "reviews_serving_ds",
+      "source_table": "amazon_books_de.books_rating_silver",
+      "output_table": "amazon_books_de.gold_reviews_serving_ds",
+      "select_columns": [
+        "book_id",
+        "id",
+        "title",
+        "review_score",
+        "review_timestamp",
+        "review_date",
+        "review_summary",
+        "review_text",
+        "review_helpfulness",
+        "load_dt",
+        "load_dttm"
+      ],
+      "filters": [
+        {
+          "column": "review_text",
+          "condition": "is_not_null"
+        },
+        {
+          "column": "review_score",
+          "condition": "is_not_null"
+        }
+      ],
+      "deduplicate_on": []
+    }
+  ]
+}

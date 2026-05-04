@@ -1,0 +1,5 @@
+{
+  "base_table_name": "amazon_books_de.books_data",
+  "file_path": "/Volumes/workspace/amazon_books_de/raw_volume/books_data.parquet",
+  "write_mode": "overwrite"
+}
