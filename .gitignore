@@ -26,3 +26,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# Local Git worktrees
+.worktrees/
